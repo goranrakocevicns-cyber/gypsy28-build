@@ -1,0 +1,33 @@
+name: Supabase database activity and availability
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '11 3,15 * * *'
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Query live posts database and verify response
+        env:
+          POSTS_URL: https://kfpdzqwtninhdkwtjruc.supabase.co/functions/v1/public-posts
+        run: |
+          python3 - <<'PY'
+          import json, os, time, urllib.request
+          url=os.environ['POSTS_URL']+'?activity_check='+str(int(time.time()))
+          for attempt in range(3):
+              try:
+                  req=urllib.request.Request(url,headers={'User-Agent':'Gypsy28-DB-Activity-Check/1.0','Cache-Control':'no-cache'})
+                  with urllib.request.urlopen(req,timeout=25) as response:
+                      data=json.load(response)
+                  if not isinstance(data,list):
+                      raise ValueError('Expected a list of posts')
+                  print('Supabase reachable, public posts:',len(data))
+                  break
+              except Exception as error:
+                  print('Attempt',attempt+1,'failed:',error)
+                  if attempt==2: raise
+                  time.sleep(15)
+          PY
