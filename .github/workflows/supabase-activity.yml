@@ -1,6 +1,9 @@
 name: Supabase database activity and availability
 on:
   workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/supabase-activity.yml'
   schedule:
     - cron: '11 3,15 * * *'
 permissions:
