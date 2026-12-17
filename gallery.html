@@ -34,10 +34,10 @@ function publishedTime(p){
     const time=Date.parse(raw);
     if(Number.isFinite(time))return time;
   }
-  return Infinity;
+  return -Infinity;
 }
 function collect(posts){
-  return posts.filter(p=>p&&typeof p==='object').sort((a,b)=>publishedTime(a)-publishedTime(b)).flatMap(p=>{
+  return posts.filter(p=>p&&typeof p==='object').sort((a,b)=>publishedTime(b)-publishedTime(a)).flatMap(p=>{
     const urls=[p.image,...(Array.isArray(p.gallery)?p.gallery:[])].map(photoUrl).filter(Boolean);
     return [...new Set(urls)].map(src=>({src,sr:p.title||'',en:p.title_en||p.title||''}));
   });
