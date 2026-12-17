@@ -1,16 +1,84 @@
 [
   {
+    "slug": "2026-12-16-сечење-шперплоче-за-gypsy-28",
+    "title": "Сечење шперплоче за Gypsy 28",
+    "title_en": "Cutting the Plywood for Gypsy 28",
+    "date": "2026-12-16 19:07:46.254+00",
+    "category": null,
+    "category_en": null,
+    "summary": "На CNC машини смо исекли већи део бродске шперплоче дебљине 6 и 9 mm.",
+    "summary_en": "We’ve cut most of the 6 mm and 9 mm marine plywood on the CNC router.",
+    "body": "У радионици смо исекли већи део бродске шперплоче за наш катамаран Gypsy 28. Користимо Joubert окуме шперплочу дебљине 6 и 9 mm. Кројне листе за CNC сечење припремили смо према плановима Ричарда Вудса.\n\nНа фотографијама се види како CNC машина сече контуре и отворе, као и како изгледају готови делови. Лепо је после толико рада на цртежима видети те исте облике у дрвету.",
+    "body_en": "In the workshop, we cut most of the marine plywood for our Gypsy 28 catamaran. We’re using 6 mm and 9 mm Joubert okoumé plywood, with cutting layouts prepared from Richard Woods’s plans.\n\nThe photos show the CNC router cutting profiles and openings, along with the finished pieces. After all that time working on the drawings, it’s good to see those same shapes in wood.",
+    "image": null,
+    "gallery": [
+      "https://kfpdzqwtninhdkwtjruc.supabase.co/storage/v1/object/public/gypsy28-images/7/1797448066691-etfl259jev.webp",
+      "https://kfpdzqwtninhdkwtjruc.supabase.co/storage/v1/object/public/gypsy28-images/7/1797448067360-0vrk712ywlqn.webp",
+      "https://kfpdzqwtninhdkwtjruc.supabase.co/storage/v1/object/public/gypsy28-images/7/1797448067885-zofbrofeg3j.webp",
+      "https://kfpdzqwtninhdkwtjruc.supabase.co/storage/v1/object/public/gypsy28-images/7/1797448068437-ryeit57bygs.webp",
+      "https://kfpdzqwtninhdkwtjruc.supabase.co/storage/v1/object/public/gypsy28-images/7/1797448068919-chft3wcjgxp.webp",
+      "https://kfpdzqwtninhdkwtjruc.supabase.co/storage/v1/object/public/gypsy28-images/7/1797448069398-8l1s2b5w19t.webp",
+      "https://kfpdzqwtninhdkwtjruc.supabase.co/storage/v1/object/public/gypsy28-images/7/1797448069902-n0n8rmf6v1.webp",
+      "https://kfpdzqwtninhdkwtjruc.supabase.co/storage/v1/object/public/gypsy28-images/7/1797448070465-j2wkfbc7f9g.webp",
+      "https://kfpdzqwtninhdkwtjruc.supabase.co/storage/v1/object/public/gypsy28-images/7/1797448070929-7brprp4tmef.webp",
+      "https://kfpdzqwtninhdkwtjruc.supabase.co/storage/v1/object/public/gypsy28-images/7/1797448071394-urew3jnrhs.webp",
+      "https://kfpdzqwtninhdkwtjruc.supabase.co/storage/v1/object/public/gypsy28-images/7/1797448073197-sjtnzbjvy3.webp",
+      "https://kfpdzqwtninhdkwtjruc.supabase.co/storage/v1/object/public/gypsy28-images/7/1797448073669-ypicutz2flp.webp"
+    ]
+  },
+  {
+    "slug": "2026-12-10-gypsy-28-od-originalnih-planova-do-3d-modela",
+    "title": "Gypsy 28 – Od originalnih planova do 3D modela",
+    "title_en": "Gypsy 28: From the Original Plans to a 3D Model",
+    "date": "2026-12-10 15:08:06.441+00",
+    "category": null,
+    "category_en": null,
+    "summary": "Planove britanskog konstruktora Ričarda Vudsa prenosimo u digitalni format da bismo pripremili delove za gradnju katamarana Gypsy 28.",
+    "summary_en": "We’re digitising British designer Richard Woods’s plans to prepare the parts for our Gypsy 28 catamaran.",
+    "body": "Korak po korak, prenosimo originalne planove u digitalni format. U AutoCAD-u izrađujemo precizne DWG crteže pojedinačnih delova konstrukcije, a u SketchUp-u razvijamo kompletan 3D model katamarana.\n\nPosebnu pažnju posvećujemo konstrukciji trupova, pregradama, uzdužnim ojačanjima i tome kako se ti delovi međusobno uklapaju. Tako ih pripremamo za CNC sečenje i kasniju montažu.\n\nNa slikama je prikazan deo dosadašnjeg rada, od 2D tehničkih crteža do 3D prikaza konstrukcije.\n\nPosao traži vreme i preciznost, ali smo sve bliže trenutku kada ćemo delove sa ekrana početi da sklapamo u radionici.",
+    "body_en": "Step by step, we’re digitising the original plans. We use AutoCAD to draw the individual structural parts as DWG files and SketchUp to build a complete 3D model of the catamaran.\n\nWe’re paying particular attention to the hull structure, the bulkheads, the longitudinal stiffeners and how those parts fit together. This helps us prepare them for CNC cutting and later assembly.\n\nThe images show some of our work so far, from 2D technical drawings to a 3D view of the structure.\n\nIt takes time and precision, but we’re getting closer to the day we can take the parts off the screen and start fitting them together in the workshop.",
+    "image": null,
+    "gallery": [
+      "https://kfpdzqwtninhdkwtjruc.supabase.co/storage/v1/object/public/gypsy28-images/5/1796915287766-1xnakeb1ymp.webp",
+      "https://kfpdzqwtninhdkwtjruc.supabase.co/storage/v1/object/public/gypsy28-images/5/1796915288715-kua7u4njuuc.webp",
+      "https://kfpdzqwtninhdkwtjruc.supabase.co/storage/v1/object/public/gypsy28-images/5/1796915289378-uekqze40hjc.webp",
+      "https://kfpdzqwtninhdkwtjruc.supabase.co/storage/v1/object/public/gypsy28-images/5/1796915290103-4wp416g5br2.webp",
+      "https://kfpdzqwtninhdkwtjruc.supabase.co/storage/v1/object/public/gypsy28-images/5/1796915290939-ywb0kr10i8k.webp",
+      "https://kfpdzqwtninhdkwtjruc.supabase.co/storage/v1/object/public/gypsy28-images/5/1796915291744-32f9co2rt95.webp",
+      "https://kfpdzqwtninhdkwtjruc.supabase.co/storage/v1/object/public/gypsy28-images/5/1796915292713-2q4cfpwvoiw.webp",
+      "https://kfpdzqwtninhdkwtjruc.supabase.co/storage/v1/object/public/gypsy28-images/5/1796915293622-t6qyhlquf8.webp"
+    ]
+  },
+  {
+    "slug": "2026-12-10-stigla-je-sperploca-za-gradnju-katamarana-gypsy-28",
+    "title": "Stigla je šperploča za gradnju katamarana Gypsy 28!",
+    "title_en": "The Plywood for Gypsy 28 Has Arrived!",
+    "date": "2026-12-10 12:48:37.355+00",
+    "category": null,
+    "category_en": null,
+    "summary": "Stigla je vodootporna brodska šperploča od okumea, koju proizvodi francuska kompanija Joubert.",
+    "summary_en": "Our waterproof okoumé marine plywood has arrived from French manufacturer Joubert.",
+    "body": "Stigla nam je šperploča za gradnju katamarana Gypsy 28. Proizvela ju je francuska kompanija Joubert od okumea, afričke vrste drveta.\n\nReč je o visokokvalitetnoj vodootpornoj šperploči namenjenoj brodogradnji. Biće jedan od glavnih materijala za gradnju našeg katamarana.\n\nŠperploču smo nabavili preko beogradske firme Ilbošper. Zahvaljujemo im na saradnji i pomoći pri nabavci.\n\nJoš jedan važan korak ka početku gradnje!",
+    "body_en": "The plywood for our Gypsy 28 catamaran has arrived. It was made by the French company Joubert from okoumé, an African timber.\n\nThis high-quality waterproof marine plywood is designed for boatbuilding and will be one of the main materials in our catamaran.\n\nWe sourced it through Ilbošper in Belgrade. Many thanks to their team for helping us with the order.\n\nOne more step toward the start of construction!",
+    "image": null,
+    "gallery": [
+      "https://kfpdzqwtninhdkwtjruc.supabase.co/storage/v1/object/public/gypsy28-images/4/1796906919123-vk22nqk8aia.webp",
+      "https://kfpdzqwtninhdkwtjruc.supabase.co/storage/v1/object/public/gypsy28-images/4/1796906920500-iv0rbv9on7s.webp",
+      "https://kfpdzqwtninhdkwtjruc.supabase.co/storage/v1/object/public/gypsy28-images/4/1796906922181-cdlb9yylhre.webp"
+    ]
+  },
+  {
     "slug": "2026-09-18-od-ideje-do-katamarana",
     "title": "Од идеје до катамарана",
     "title_en": "From an Idea to a Catamaran",
-    "date": "2026-09-18T10:15:00+00:00",
+    "date": "2026-09-18 10:15:00+00",
     "category": "Дневник градње",
     "category_en": "Build journal",
-    "image": "https://www.sailingcatamarans.com/ASSETS/gypsy.gif",
-    "gallery": [],
+    "summary": "Свака градња почиње много пре првог реза шперплоче. Почиње идејом, избором пројекта и одлукама које ће касније одредити цео брод.",
+    "summary_en": "Every build begins long before the first sheet of plywood is cut — with an idea, the choice of design and the decisions that will later shape the entire boat.",
     "body": "Свака градња почиње много пре првог реза шперплоче. Почиње идејом, избором пројекта и одлукама које ће касније одредити цео брод.\\n\\nЗа основу нашег катамарана изабран је Richard Woods Gypsy 28. Овај дневник пратиће цео пут — од планова и припреме материјала, преко изградње трупова и надграђа, до опремања и првог поринућа.\\n\\nНа почетку, основни изглед Gypsy 28 и распоред представљају полазну тачку нашег пројекта.",
     "body_en": "Every build begins long before the first sheet of plywood is cut. It begins with an idea, the choice of design and the decisions that will later shape the entire boat.\\n\\nWe chose the Richard Woods Gypsy 28 as the basis for our catamaran. This journal will follow the entire journey — from the plans and preparation of materials, through construction of the hulls and superstructure, to fitting out and the first launch.\\n\\nAt the beginning, the basic Gypsy 28 profile and layout form the starting point for our project.",
-    "summary": "Свака градња почиње много пре првог реза шперплоче. Почиње идејом, избором пројекта и одлукама које ће касније одредити цео брод.",
-    "summary_en": "Every build begins long before the first sheet of plywood is cut — with an idea, the choice of design and the decisions that will later shape the entire boat."
+    "image": "https://www.sailingcatamarans.com/ASSETS/gypsy.gif",
+    "gallery": []
   }
 ]
