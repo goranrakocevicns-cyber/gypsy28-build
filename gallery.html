@@ -1,12 +1,12 @@
-<!doctype html><html lang="sr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Галерија — Gypsy 28 Build</title><link rel="stylesheet" href="./style.css"><style>main{max-width:1200px;margin:auto;padding:32px 20px 70px}.gallery-head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:28px}.gallery-head h1{margin:.2em 0}.gallery-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px}.gallery-item{margin:0}.gallery-item button{display:block;width:100%;border:0;padding:0;background:#eef2f5;cursor:zoom-in;border-radius:9px;overflow:hidden}.gallery-item img{display:block;width:100%;height:210px;object-fit:cover}.lightbox{position:fixed;inset:0;background:rgba(0,0,0,.94);display:none;align-items:center;justify-content:center;z-index:9999}.lightbox.open{display:flex}.lightbox img{max-width:94vw;max-height:92vh;object-fit:contain}.lb-close,.lb-prev,.lb-next{position:absolute;border:0;background:rgba(0,0,0,.35);color:#fff;font-size:38px;padding:12px;cursor:pointer}.lb-close{right:16px;top:8px}.lb-prev{left:8px}.lb-next{right:8px}.empty{padding:30px 0;color:#667}@media(max-width:600px){.gallery-grid{grid-template-columns:repeat(2,1fr);gap:8px}.gallery-item img{height:150px}}</style></head><body><main><div class="gallery-head"><div><a href="./#dnevnik">← <span id="backText">Назад</span></a><p class="eyebrow" id="eyebrow">ГАЛЕРИЈА</p><h1 id="title">Фотографије изградње</h1><p id="intro">Све фотографије из дневника, поређане редом којим су објављене.</p></div><div class="lang-switch"><button type="button" data-lang="sr">SR</button><span>|</span><button type="button" data-lang="en">EN</button></div></div><div id="gallery" class="gallery-grid"><p class="empty">Учитавање…</p></div></main><div class="lightbox" id="lightbox"><button class="lb-close">×</button><button class="lb-prev">‹</button><img alt=""><button class="lb-next">›</button></div><script>
+<!doctype html><html lang="sr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Галерија — Gypsy 28 Build</title><link rel="stylesheet" href="./style.css"><style>main{max-width:1200px;margin:auto;padding:32px 20px 70px}.gallery-head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:28px}.gallery-head h1{margin:.2em 0}.gallery-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px}.gallery-item{margin:0}.gallery-item button{display:block;width:100%;border:0;padding:0;background:#eef2f5;cursor:zoom-in;border-radius:9px;overflow:hidden}.gallery-item img{display:block;width:100%;height:210px;object-fit:cover}.lightbox{position:fixed;inset:0;background:rgba(0,0,0,.94);display:none;align-items:center;justify-content:center;z-index:9999}.lightbox.open{display:flex}.lightbox img{max-width:94vw;max-height:92vh;object-fit:contain}.lb-close,.lb-prev,.lb-next{position:absolute;border:0;background:rgba(0,0,0,.35);color:#fff;font-size:38px;padding:12px;cursor:pointer}.lb-close{right:16px;top:8px}.lb-prev{left:8px}.lb-next{right:8px}.empty{padding:30px 0;color:#667}@media(max-width:600px){.gallery-grid{grid-template-columns:repeat(2,1fr);gap:8px}.gallery-item img{height:150px}}</style></head><body><main><div class="gallery-head"><div><a href="./#dnevnik">← <span id="backText">Назад</span></a><p class="eyebrow" id="eyebrow">ГАЛЕРИЈА</p><h1 id="title">Фотографије изградње</h1><p id="intro">Све фотографије из дневника, од најновијих ка најстаријим.</p></div><div class="lang-switch"><button type="button" data-lang="sr">SR</button><span>|</span><button type="button" data-lang="en">EN</button></div></div><div id="gallery" class="gallery-grid"><p class="empty">Учитавање…</p></div></main><div class="lightbox" id="lightbox"><button class="lb-close">×</button><button class="lb-prev">‹</button><img alt=""><button class="lb-next">›</button></div><script>
 const LIVE_URL='https://kfpdzqwtninhdkwtjruc.supabase.co/functions/v1/public-posts';
 const BACKUP_URL='./content/posts/index.json', CACHE_KEY='gypsy28-posts-cache-v1';
 const gallery=document.getElementById('gallery'), lb=document.getElementById('lightbox');
 let lang='sr',photos=[],ix=0,state='loading';
 try{if(localStorage.getItem('gypsy-lang')==='en')lang='en'}catch{}
 const words={
-  sr:{title:'Фотографије изградње',eyebrow:'ГАЛЕРИЈА',back:'Назад на дневник',intro:'Све фотографије из дневника, поређане редом којим су објављене.',loading:'Учитавање…',empty:'Још нема фотографија.',error:'Галерија тренутно није доступна. Освежите страницу.',close:'Затвори',prev:'Претходна фотографија',next:'Следећа фотографија'},
-  en:{title:'Build photographs',eyebrow:'GALLERY',back:'Back to the journal',intro:'All photographs from the journal, in the order they were published.',loading:'Loading…',empty:'No photographs yet.',error:'The gallery is temporarily unavailable. Please refresh.',close:'Close',prev:'Previous photograph',next:'Next photograph'}
+  sr:{title:'Фотографије изградње',eyebrow:'ГАЛЕРИЈА',back:'Назад на дневник',intro:'Све фотографије из дневника, од најновијих ка најстаријим.',loading:'Учитавање…',empty:'Још нема фотографија.',error:'Галерија тренутно није доступна. Освежите страницу.',close:'Затвори',prev:'Претходна фотографија',next:'Следећа фотографија'},
+  en:{title:'Build photographs',eyebrow:'GALLERY',back:'Back to the journal',intro:'All photographs from the journal, newest first.',loading:'Loading…',empty:'No photographs yet.',error:'The gallery is temporarily unavailable. Please refresh.',close:'Close',prev:'Previous photograph',next:'Next photograph'}
 };
 function labels(){
   const w=words[lang];
@@ -94,18 +94,14 @@ async function fetchPosts(url,timeoutMs=4500){
   return posts;}finally{clearTimeout(timer)}
 }
 async function loadGallery(){
-  let posts;
-  try{
-    posts=await fetchPosts(LIVE_URL+'?t='+Date.now());
-    try{localStorage.setItem(CACHE_KEY,JSON.stringify(posts))}catch{}
-  }catch{
-    try{const cached=JSON.parse(localStorage.getItem(CACHE_KEY)||'null');if(Array.isArray(cached))posts=cached}catch{}
-    try{const backup=await fetchPosts(BACKUP_URL);if(!posts||(Array.isArray(backup)&&backup.length>posts.length))posts=backup}catch{}
-  }
-  photos=posts?collect(posts):[];
-  state=posts?'empty':'error';
-  render();
+  let posts=null;
+  try{posts=await fetchPosts(BACKUP_URL,4500)}catch(e){console.warn('GitHub backup unavailable',e)}
+  if(!posts){try{const cached=JSON.parse(localStorage.getItem(CACHE_KEY)||'null');if(Array.isArray(cached))posts=cached}catch{}}
+  if(posts){photos=collect(posts);state='empty';render();}
+  try{const live=await fetchPosts(LIVE_URL+'?t='+Date.now());if(!posts||live.length>=posts.length){photos=collect(live);state='empty';render();try{localStorage.setItem(CACHE_KEY,JSON.stringify(live))}catch{}}}
+  catch(e){console.warn('Live gallery unavailable; GitHub backup in use',e);if(!posts){state='error';render()}}
 }
+
 labels();
 loadGallery();
 </script></body></html>
