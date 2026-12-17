@@ -85,12 +85,13 @@ document.addEventListener('keydown',e=>{
 let sx=0;
 lb.addEventListener('touchstart',e=>sx=e.changedTouches[0].screenX);
 lb.addEventListener('touchend',e=>{const d=e.changedTouches[0].screenX-sx;if(Math.abs(d)>45)show(ix+(d<0?1:-1))});
-async function fetchPosts(url){
-  const r=await fetch(url,{cache:'no-store'});
+async function fetchPosts(url,timeoutMs=4500){
+  const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),timeoutMs);
+  try{const r=await fetch(url,{cache:'no-store',signal:controller.signal});
   if(!r.ok)throw Error('Posts: '+r.status);
   const posts=await r.json();
   if(!Array.isArray(posts))throw Error('Invalid posts');
-  return posts;
+  return posts;}finally{clearTimeout(timer)}
 }
 async function loadGallery(){
   let posts;
@@ -99,7 +100,7 @@ async function loadGallery(){
     try{localStorage.setItem(CACHE_KEY,JSON.stringify(posts))}catch{}
   }catch{
     try{const cached=JSON.parse(localStorage.getItem(CACHE_KEY)||'null');if(Array.isArray(cached))posts=cached}catch{}
-    if(!posts){try{posts=await fetchPosts(BACKUP_URL)}catch{}}
+    try{const backup=await fetchPosts(BACKUP_URL);if(!posts||(Array.isArray(backup)&&backup.length>posts.length))posts=backup}catch{}
   }
   photos=posts?collect(posts):[];
   state=posts?'empty':'error';
