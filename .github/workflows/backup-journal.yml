@@ -1,6 +1,10 @@
 name: Backup Gypsy 28 journal and photos
 on:
   workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/backup-journal.yml'
+      - 'scripts/backup_journal.py'
   schedule:
     - cron: '17 */6 * * *'
 permissions:
