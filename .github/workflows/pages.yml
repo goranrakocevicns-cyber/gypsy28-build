@@ -70,6 +70,27 @@ jobs:
                   s=re.sub(r"POST_VERSION='[^']*'","POST_VERSION='"+ver+"'",s)
               if s!=original:p.write_text(s,encoding='utf-8')
           PY
+      - name: Preserve project-prefixed URLs on the custom domain
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import shutil
+
+          # GitHub project Pages uses /gypsy28-build/ on its default host,
+          # while the custom host serves this same artifact from /. Keep the
+          # old prefix accessible without changing stored photo/comment keys.
+          destination = Path('gypsy28-build')
+          destination.mkdir(exist_ok=True)
+          for file in (
+              'index.html', 'post.html', 'gallery.html', 'style.css', 'site.js',
+              'live-refresh.js', 'fallback-data.js', 'supabase-content-loader.js',
+              'OneSignalSDKWorker.js',
+          ):
+              shutil.copy2(file, destination / file)
+          for directory in ('admin', 'content', 'images', 'en', 'sr'):
+              if Path(directory).is_dir():
+                  shutil.copytree(directory, destination / directory, dirs_exist_ok=True)
+          PY
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
