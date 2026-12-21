@@ -2,6 +2,7 @@ const fs=require('fs');
 const path=require('path');
 const dir=path.join(__dirname,'content','posts');
 const out=path.join(dir,'index.json');
+if (process.env.GITHUB_ACTIONS === 'true' && fs.existsSync(out)) require('./build-bilingual-pilot')(JSON.parse(fs.readFileSync(out,'utf8')));
 const RAW_BASE='https://raw.githubusercontent.com/goranrakocevicns-cyber/gypsy28-build/main/';
 function parseFrontMatter(text){const m=text.match(/^---\s*\n([\s\S]*?)\n---\s*\n?([\s\S]*)$/);if(!m)return null;const data={};let gallery=[];let inGallery=false;for(const line of m[1].split(/\r?\n/)){if(/^gallery:\s*$/.test(line)){inGallery=true;continue;}if(inGallery){const g=line.match(/^\s*-\s*(?:image:\s*)?["']?([^"']+?)["']?\s*$/);if(g){gallery.push(g[1].trim());continue;}if(/^\S/.test(line))inGallery=false;else continue;}const i=line.indexOf(':');if(i<0)continue;const key=line.slice(0,i).trim();let value=line.slice(i+1).trim();if((value.startsWith('"')&&value.endsWith('"'))||(value.startsWith("'")&&value.endsWith("'")))value=value.slice(1,-1);data[key]=value;}data.gallery=gallery;data.body=m[2].trim();return data;}
 function clean(s=''){return s.replace(/[#>*_`\[\]]/g,'').replace(/\([^)]*\)/g,'').replace(/\s+/g,' ').trim();}
